@@ -1,0 +1,15 @@
+html.dark {
+  --el-color-primary: #15af74;
+  --el-color-primary-light-3: #4e8e2f;
+  --el-color-primary-light-5: #3e6b27;
+  --el-color-primary-light-7: #2d481f;
+  --el-color-primary-light-8: #25371c;
+  --el-color-primary-light-9: #1c2518;
+  --el-color-primary-dark-2: #85ce61;
+  .table-container .el-table {
+    --el-table-header-bg-color: #222;
+    --el-table-header-text-color: var(--el-text-color-primary);
+    --el-table-text-color: var(--el-text-color-regular);
+    --el-table-border-color: var(--el-border-color-lighter);
+  }
+}

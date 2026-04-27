@@ -1,0 +1,128 @@
+.constant-status {
+  --el-tag-border-radius: 16px;
+  --el-tag-font-size: 12px;
+  padding: 1px 16px;
+  // height: 28px;
+  transition: none;
+  .el-icon,
+  .name {
+    vertical-align: top;
+    line-height: 1;
+    cursor: default;
+  }
+
+  &.dot-status {
+    .name {
+      color: var(--el-text-color-primary);
+    }
+  }
+  &.el-tag--text {
+    padding: 0;
+    font-size: var(--el-font-size-base);
+    --el-tag-bg-color: transparent;
+    --el-tag-border-color: transparent;
+    --el-tag-hover-color: rgb(31, 41, 55);
+    --el-tag-text-color: rgb(31, 41, 55);
+  }
+  &.el-tag--default {
+    
+    --el-tag-font-size: var(--el-font-size-base);
+    --el-tag-bg-color: transparent;
+    --el-tag-border-color: transparent;
+    --el-tag-hover-color: var(--el-text-color-primary);
+    --el-tag-text-color: var(--el-text-color-primary);
+    &.el-tag--light {
+      --el-tag-font-size: 12px;
+      padding: 0 16px;
+    }
+    &.el-tag--dark {
+      --el-tag-bg-color: rgb(31, 41, 55);
+      --el-tag-border-color: rgb(31, 41, 55);
+      --el-tag-hover-color: rgb(31, 41, 55);
+      --el-tag-text-color: #fff;
+      --el-tag-font-size: 12px;
+      padding: 0 16px;
+    }
+  }
+  &.el-tag--gray {
+    --el-tag-bg-color: rgb(229, 231, 235);
+    --el-tag-border-color: rgba(209, 213, 219, 0.4);
+    --el-tag-hover-color: rgb(31, 41, 55);
+    --el-tag-text-color: rgb(31, 41, 55);
+    &.el-tag--dark {
+      --el-tag-bg-color: rgb(31, 41, 55);
+      --el-tag-border-color: rgb(31, 41, 55);
+      --el-tag-hover-color: rgb(31, 41, 55);
+      --el-tag-text-color: #fff;
+    }
+    &.el-tag--plain {
+      --el-tag-bg-color: var(--el-fill-color-blank);
+    }
+  }
+  &.el-tag--teal {
+    --el-tag-bg-color: rgba(255, 251, 230, 1);
+    --el-tag-border-color: rgba(13, 148, 136, 0.4);
+    --el-tag-hover-color: rgba(20, 184, 166, 1);
+    --el-tag-text-color: rgba(20, 184, 166, 1);
+    &.el-tag--dark {
+      --el-tag-bg-color: rgba(20, 184, 166, 1);
+      --el-tag-border-color: rgba(20, 184, 166, 1);
+      --el-tag-hover-color: rgba(20, 184, 166, 1);
+      --el-tag-text-color: #fff;
+    }
+    &.el-tag--plain {
+      --el-tag-bg-color: var(--el-fill-color-blank);
+    }
+  }
+  &.el-tag--purple {
+    --el-tag-bg-color: rgba(255, 251, 230, 1);
+    --el-tag-border-color: rgba(168, 85, 247, 0.8);
+    --el-tag-hover-color: rgba(168, 85, 247, 1);
+    --el-tag-text-color: rgba(168, 85, 247, 1);
+    &.el-tag--dark {
+      --el-tag-bg-color: rgba(168, 85, 247, 1);
+      --el-tag-border-color: rgba(168, 85, 247, 1);
+      --el-tag-hover-color: rgba(168, 85, 247, 1);
+      --el-tag-text-color: #fff;
+    }
+    &.el-tag--plain {
+      --el-tag-bg-color: var(--el-fill-color-blank);
+    }
+  }
+
+  &.no-border {
+    border: 0 !important;
+    background: none;
+  }
+}
+
+.constant-status-step {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  .item {
+    display: flex;
+    align-items: center;
+    .constant-status {
+      padding: 1px 16px;
+    }
+    &:not(.active) {
+      .constant-status {
+        --el-tag-bg-color: rgb(229, 231, 235);
+        --el-tag-border-color: rgb(229, 231, 235);
+        --el-tag-hover-color: rgb(229, 231, 235);
+        --el-tag-text-color: rgb(31, 41, 55);
+        opacity: 0.3;
+        background-color: rgb(229, 231, 235) !important;
+        border-color: transparent !important;
+      }
+    }
+  }
+  .item.item-arrow {
+    margin: 0 10px;
+    opacity: 0.3;
+    &.active {
+      opacity: 1;
+    }
+  }
+}

@@ -1,0 +1,89 @@
+.el-button.is-link {
+  font-weight: 600;
+  padding-left: 0;
+  padding-right: 0;
+}
+.el-empty {
+  line-height: 1;
+}
+.el-main {
+  padding-left: 40px;
+  padding-right: 40px;
+}
+.el-input-number {
+  &.is-without-controls,
+  &.is-controls-right {
+    .el-input__inner {
+      text-align: left;
+    }
+  }
+}
+.el-radio-group {
+  vertical-align: top;
+}
+.el-input {
+  width: 100%;
+}
+.el-table .cell {
+  line-height: 20px;
+  .el-input-number {
+    max-width: 100%;
+  }
+}
+.el-button--danger.is-link {
+  --el-button-text-color: rgb(220, 38, 38, 0.9);
+  opacity: 0.6;
+  &:hover {
+    opacity: 0.7;
+  }
+}
+.el-button--primary {
+  --el-button-hover-bg-color: var(--el-color-primary);
+  --el-button-hover-border-color: var(--el-color-primary);
+}
+.el-form-item.is-required:not(.is-no-asterisk).asterisk-left > .el-form-item__label-wrap > .el-form-item__label:before,
+.el-form-item.is-required:not(.is-no-asterisk).asterisk-left > .el-form-item__label:before {
+  margin-left: -11px;
+}
+.el-select {
+  min-width: 150px;
+  max-width: 100%;
+}
+.el-table__body tr.current-row>td.el-table__cell{
+  background-color: var(--el-table-current-row-bg-color)!important;
+}
+body {
+  .el-table__empty-block {
+    height: auto !important;
+  }
+  // .el-button.is-link:focus{
+  //   color: var(--el-button-text-color)
+  // }
+  .el-pagination.is-background .btn-next:disabled,
+  .el-pagination.is-background .btn-prev:disabled {
+    background: none;
+  }
+  .el-divider {
+    border-color: var(--el-border-color-light);
+  }
+  .el-button {
+    opacity: 0.9;
+    --el-button-hover-link-text-color: var(--el-button-text-color);
+
+    &:hover {
+      opacity: 1;
+    }
+    &.is-disabled {
+      opacity: 0.5;
+      color: var(--el-button-text-color) !important;
+    }
+  }
+  .el-checkbox {
+    height: 20px;
+  }
+  //el-tabs组件，线条变细
+  .el-tabs__nav-wrap::after,
+  .el-tabs__active-bar {
+    height: 1px;
+  }
+}

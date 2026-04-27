@@ -1,0 +1,122 @@
+.table-container {
+  .el-button.is-link {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .el-table {
+    margin-left: -8px;
+    margin-right: -8px;
+    width: auto;
+    max-width: none;
+    --el-table-bg-color: transparent;
+    --el-table-header-bg-color: transparent;//var(--el-bg-color-page);
+    --el-table-tr-bg-color: transparent;
+    --el-table-header-text-color: #9ea3a9;
+    --el-table-border-color: rgb(229, 231, 235);
+    --el-table-row-hover-bg-color: var(--el-color-primary-light-9);
+    .cell {
+      padding: 0 8px;
+      
+    }
+    th {
+      font-weight: 400;
+    }
+    .el-table-fixed-column--right{
+      background-color: rgba(255,255,255,.3);
+    }
+    .el-table__cell {
+      backdrop-filter: blur(8px);
+    }
+    .el-table__expand-icon{
+      display: inline-flex;
+      align-items: center;
+    }
+
+    tbody {
+      .el-table__cell {
+        padding: 9px 0;
+      }
+    }
+    &.el-table--medium {
+      tbody {
+        .el-table__cell {
+          padding: 12px 0;
+        }
+      }
+    }
+    &.el-table--small {
+      tbody {
+        .el-table__cell {
+          padding: 4px 0;
+        }
+      }
+      .el-button {
+        font-size: 12px;
+        padding-left: 0;
+        padding-right: 0;
+      }
+    }
+  }
+  .curd-table-page{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  .pagination {
+    margin: 15px 0;
+    justify-content: end;
+    font-weight: normal;
+    --el-pagination-button-bg-color: transparent;
+    &.is-background .btn-next, &.is-background .btn-prev{
+      color: var(--el-color-primary);
+      font-weight: 600;
+      &:disabled{
+        // opacity: .5;
+        color: var(--el-text-color-placeholder);
+      }
+    }
+  }
+  .table-control {
+    display: flex;
+    justify-content: space-between;
+    .btn-control {
+      padding-bottom: 10px;
+    }
+    .min-control {
+      padding-bottom: 10px;
+    }
+  }
+  .s-table-filter {
+    margin-bottom: 10px;
+    margin-left: -20px;
+    margin-right: -20px;
+    padding: 0 20px 5px;
+    border-bottom: 10px solid var(--el-bg-color-page);
+    .el-form--inline {
+      .el-form-item {
+        margin-right: 15px;
+      }
+    }
+  }
+  .el-button + .dropdown-item {
+    margin-left: 10px;
+    vertical-align: middle;
+  }
+  .page-numer {
+    color: var(--el-text-color-secondary);
+  }
+  .header-td {
+    display: inline-flex;
+    align-items: center;
+    word-break: break-word;
+    &.center {
+      justify-content: center;
+    }
+    &.right {
+      justify-content: flex-end;
+    }
+  }
+  .el-loading-mask{
+    background: none;
+  }
+}

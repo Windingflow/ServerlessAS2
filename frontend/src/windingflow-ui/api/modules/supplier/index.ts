@@ -1,0 +1,11 @@
+import shipments from "./shipments"
+import purchases from "./purchases"
+import forwards from "./forwards"
+import invoices from "./invoices"
+import products from "./products"
+import serialNumbers from "./serialNumbers"
+import upload from "./upload"
+import oplogs from "./oplogs"
+import payments from "./payments"
+import companyProfiles from "./companyProfiles"
+export default { shipments, purchases, forwards, invoices, products, serialNumbers, upload, oplogs, payments, companyProfiles }

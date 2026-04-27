@@ -1,0 +1,4 @@
+Name,SKU,SupplierName,Price ( USD ),Size X,Size Y,Size Z,Size Unit ( MM or IN ),Weight(G.W.),Weight Unit(G.W.),Weight(N.W.),Weight Unit(N.W.),Out Carton X,Out Carton Y,Out Carton Z,Out Carton Size Unit,Remark,Market ( US or EU ),Type (PRODUCT or COMPONENT)
+Product A,SKU-A,Supplier A,10,10,20,30,MM,5,KG,5,KG,10,20,30,MM,,US,PRODUCT
+Product B,SKU-B,Supplier A,10,10,20,30,IN,15,LB,15,LB,10,20,30,IN,,US,PRODUCT
+Product C,SKU-C,Supplier A,10,10,20,30,MM,25,KG,25,KG,10,20,30,MM,,EU,COMPONENT

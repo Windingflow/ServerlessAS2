@@ -1,0 +1,136 @@
+@use "normalize.css" as *;
+@use "element-plus/theme-chalk/el-loading.css" as *;
+@use "element-plus/theme-chalk/el-message.css" as *;
+@use "element-plus/theme-chalk/el-message-box.css" as *;
+@use "element-plus/theme-chalk/dark/css-vars.css" as *;
+@use "./dark/css-vars.scss" as *;
+@use "./reset.scss" as *;
+@use "./mixins.scss" as *;
+@use "./vars.scss" as *;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: var(--el-font-family);
+  line-height: 20px;
+  font-size: var(--el-font-size-base);
+  color: var(--el-text-color-primary);
+  background-color: var(--el-bg-color-page);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+a {
+  color: var(--el-color-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+// 滚动条样式
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-button {
+  display: none;
+}
+::-webkit-scrollbar-track:vertical {
+  background-color: black;
+}
+::-webkit-scrollbar-track-piece {
+  background: #fff;
+}
+::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: #999;
+}
+::-webkit-scrollbar-corner {
+  background-color: #535353;
+}
+::-webkit-scrollbar-resizer {
+  background-color: #ff6e00;
+}
+.center-main {
+  padding: 20px;
+  margin: 20px;
+  margin-top: 0;
+}
+/**
+ * 此部分样式为原型里的样式，这里搬过来为了与原型保持一致
+ */
+label,
+.el-form-item__label {
+  opacity: 0.7;
+  font-weight: 600;
+}
+.el-radio{
+  opacity: 1;
+}
+table tr th {
+  font-weight: 400;
+  text-transform: uppercase;
+}
+.input-amount {
+  .el-input__inner {
+    text-align: right;
+  }
+}
+.el-main > .table-container,.center-main > .table-container{
+  padding-top: 20px;
+  min-height: 96%;
+  .el-table{
+    overflow: visible;
+  }
+  .el-table__header-wrapper{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(8px);
+  }
+}
+.el-main >.list-header ~.table-container{
+  padding-top: 0;
+}
+.opacity-60{
+  opacity: .6
+}
+.text-right{
+  text-align: right;
+  &.el-input-number{
+    .el-input__inner{
+      text-align: right;
+    }
+  }
+  &.el-date-editor{
+    .el-input__inner{
+      text-align: right;
+    }
+    .el-input__wrapper{
+      flex-direction: row-reverse;
+    }
+    .el-input__prefix-inner>:last-child{
+      margin-right: 0;
+      margin-left: 8px;
+    }
+    .el-input__suffix-inner>:last-child{
+      margin-left: 0;
+      margin-right: 8px;
+    }
+  }
+}
+.text-left{
+  text-align: left;
+  &.el-input-number{
+    .el-input__inner{
+      text-align: left;
+    }
+  }
+  &.el-date-editor{
+    .el-input__inner{
+      text-align: left;
+    }
+  }
+}
